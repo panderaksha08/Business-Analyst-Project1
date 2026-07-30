@@ -145,6 +145,6 @@ The dataset includes:
 
 ## 👤 Author
 
-**Lokesh Pande**
+**Raksha Pande**
 
-If you found this project useful, feel free to ⭐ this repository and connect with me on LinkedIn.
+If you found this project useful, feel free to ⭐ this repository and connect with me on LinkedIn .
